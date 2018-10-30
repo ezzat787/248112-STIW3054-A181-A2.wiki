@@ -19,7 +19,9 @@
 
 * JAR file use 
 
-  * [Jsoup](https://mvnrepository.com/artifact/com.itextpdf/itextpdf/5.5.13)
+   1. [Apache POI](https://poi.apache.org/download.html)
+
+   2. [iText](https://mvnrepository.com/artifact/com.itextpdf/itextpdf/5.5.13)
 
 * implimentation video 
 [YOUTUBE](https://www.youtube.com/watch?v=1_JjjH4xCDw)
